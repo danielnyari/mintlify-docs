@@ -1,0 +1,77 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "name": "Flokoa",
+  "theme": "aspen",
+  "logo": {
+    "light": "https://media.brand.dev/1a586456-60bc-4246-809c-d193c8f936ce.png",
+    "dark": "https://media.brand.dev/1a586456-60bc-4246-809c-d193c8f936ce.png"
+  },
+  "favicon": "https://media.brand.dev/d8c26344-c6dd-4c0f-bd30-7645fdcf01dd.png",
+  "colors": {
+    "primary": "#0b0be0",
+    "light": "#7c7c9e",
+    "dark": "#c7c7d9"
+  },
+  "navbar": {
+    "primary": {
+      "type": "github",
+      "href": "https://github.com/danielnyari/flokoa"
+    }
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "architecture"
+            ]
+          },
+          {
+            "group": "Core Resources",
+            "pages": [
+              "resources/agent",
+              "resources/model-provider",
+              "resources/model",
+              "resources/agent-tool",
+              "resources/instruction",
+              "resources/agent-workflow"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/deploy-first-agent",
+              "guides/connect-llm-provider",
+              "guides/add-tools",
+              "guides/high-availability",
+              "guides/namespace-organization"
+            ]
+          },
+          {
+            "group": "Python SDK",
+            "pages": [
+              "sdk/overview",
+              "sdk/pydantic-ai",
+              "sdk/google-adk",
+              "sdk/cli"
+            ]
+          },
+          {
+            "group": "Operations",
+            "pages": [
+              "operations/installation",
+              "operations/kubectl-reference",
+              "operations/observability",
+              "operations/troubleshooting"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

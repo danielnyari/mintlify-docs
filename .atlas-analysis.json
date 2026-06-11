@@ -1,0 +1,94 @@
+{
+  "projectType": "infrastructure",
+  "projectName": "Flokoa",
+  "projectDescription": "Flokoa is a Kubernetes-native open-source platform for deploying and managing AI agents declaratively using Custom Resource Definitions.",
+  "theme": "aspen",
+  "primaryColor": "#0b0be0",
+  "lightColor": "#7c7c9e",
+  "darkColor": "#c7c7d9",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "architecture"
+            ]
+          },
+          {
+            "group": "Core Resources",
+            "pages": [
+              "resources/agent",
+              "resources/model-provider",
+              "resources/model",
+              "resources/agent-tool",
+              "resources/instruction",
+              "resources/agent-workflow"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/deploy-first-agent",
+              "guides/connect-llm-provider",
+              "guides/add-tools",
+              "guides/high-availability",
+              "guides/namespace-organization"
+            ]
+          },
+          {
+            "group": "Python SDK",
+            "pages": [
+              "sdk/overview",
+              "sdk/pydantic-ai",
+              "sdk/google-adk",
+              "sdk/cli"
+            ]
+          },
+          {
+            "group": "Operations",
+            "pages": [
+              "operations/installation",
+              "operations/kubectl-reference",
+              "operations/observability",
+              "operations/troubleshooting"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Kubernetes-native agent management via Custom Resource Definitions (CRDs)",
+    "Support for OpenAI, Anthropic, Google Gemini, and AWS Bedrock LLM providers",
+    "OpenAPI-backed AgentTool resources for integrating external APIs and internal services",
+    "Agent-to-Agent (A2A) protocol support for inter-agent communication",
+    "Standard and template runtime modes for flexible agent deployment",
+    "Multi-framework support: pydantic-ai, Google ADK, LangChain, CrewAI, AutoGen, Marvin",
+    "Cross-namespace resource sharing for models, providers, and tools",
+    "AgentWorkflow orchestration compiled to Argo WorkflowTemplates",
+    "Python SDK with pydantic-ai and Google ADK integrations",
+    "Helm chart for easy cluster deployment",
+    "SSE watch endpoints and AG-UI playground via embedded web UI"
+  ],
+  "publicApiSurface": [
+    "Agent CRD (agent.flokoa.ai/v1alpha1)",
+    "ModelProvider CRD (agent.flokoa.ai/v1alpha1)",
+    "Model CRD (agent.flokoa.ai/v1alpha1)",
+    "AgentTool CRD (agent.flokoa.ai/v1alpha1)",
+    "Instruction CRD (agent.flokoa.ai/v1alpha1)",
+    "AgentWorkflow CRD (agent.flokoa.ai/v1alpha1)",
+    "flokoa run --module --host --port --framework",
+    "PydanticAIAgentExecutor",
+    "GoogleADKAgentExecutor",
+    "FlokoaAgentExecutor",
+    "kubectl apply -f install.yaml (operator installation)",
+    "Helm chart: flokoa/flokoa",
+    "OpenTelemetry tracing integration",
+    "A2A protocol gateway endpoints"
+  ]
+}
